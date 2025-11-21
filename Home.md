@@ -8,6 +8,7 @@ This Wiki will help us publish current versions of our process and procedure doc
 
 ## Codes of Conduct
 * [Member Code of Conduct](https://github.com/Solarpunks-dtw/Homepage/wiki/Member-Code-of-Conduct)
+* [Moderator Code of Conduct](https://github.com/Solarpunks-dtw/Homepage/wiki/Moderator-Code-of-Conduct)
 
 ## Roadmaps
 

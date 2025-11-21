@@ -7,7 +7,7 @@ DTW stands for "Disaffected Tech Workers", so if you're disaffected, and tech-in
 This Wiki will help us publish current versions of our process and procedure documents.
 
 ## Codes of Conduct
-* [Member Code of Conduct](url)
+* [Member Code of Conduct](https://github.com/Solarpunks-dtw/Homepage/wiki/Member-Code-of-Conduct)
 
 ## Roadmaps
 
